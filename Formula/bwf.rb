@@ -1,28 +1,28 @@
 class Bwf < Formula
   desc "Build and serve Bend web applications"
   homepage "https://github.com/vcombey/bwf"
-  version "0.1.11.0"
+  version "0.1.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.11.0/bwf-0.1.11.0-darwin-arm64", using: :nounzip
-      sha256 "c96a467087c06fc2047fdb1d8c1c0f6a2163f72e9f1b064099c3af76f6460d99"
+      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.12.0/bwf-0.1.12.0-darwin-arm64", using: :nounzip
+      sha256 "4acf2db9904a63007cd56498304d31e7729cd69e1936ba142d7f02b0e85f5ab0"
     end
     on_intel do
-      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.11.0/bwf-0.1.11.0-darwin-x64", using: :nounzip
-      sha256 "3789b2a1abe44281a16634fba9f514fa1f4aa11bb81d7536d03bc3f2d9648630"
+      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.12.0/bwf-0.1.12.0-darwin-x64", using: :nounzip
+      sha256 "d3ffe12b42f7916b398a07a3e58fa56fae6d6d28834fae188c2bc7101892832e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.11.0/bwf-0.1.11.0-linux-arm64", using: :nounzip
-      sha256 "019b44d6f08455237e440897b1ba7f29b0bb55cdd422e7fbdcc61875ca5462cd"
+      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.12.0/bwf-0.1.12.0-linux-arm64", using: :nounzip
+      sha256 "be8c25577949ef02cf9dd044c43faff1a2084130766db0b84649fb7262820d37"
     end
     on_intel do
-      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.11.0/bwf-0.1.11.0-linux-x64", using: :nounzip
-      sha256 "2fd69888de2e4c38596920e266e08f015fde5504b6d9faed1e30665512a59407"
+      url "https://github.com/vcombey/bwf/releases/download/cli-v0.1.12.0/bwf-0.1.12.0-linux-x64", using: :nounzip
+      sha256 "2363b9503b9be86e1cf4ae8c65a46859e0a2df25635a9d86dc7ee85c324f1e10"
     end
   end
 
